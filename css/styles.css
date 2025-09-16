@@ -1,0 +1,140 @@
+/* UTILIDADES */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f4f9;
+  display: flex;
+  justify-content: center;
+  padding: 20px;
+}
+
+h3{
+    margin: 0;
+}
+
+p{
+    margin: .3rem;
+}
+
+.phone {
+  width: 360px;
+  height: 640px;
+  background: #fff;
+  border-radius: 20px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.screen {
+  flex: 1;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.app-title {
+  margin: 0 0 20px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.section-title {
+  margin: 20px 0 10px;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.incident-card {
+    display: flex;
+    align-items: center;
+    background: #f7f6fa;
+    border-radius: 12px;
+    margin-bottom: 12px;
+    gap: .5rem;
+}
+
+.incident-card img{
+    width: 7rem;
+    height: 7rem;
+}
+
+.meta {
+    display: flex;
+    flex-direction: column;
+    font-size: 10px;
+    color: #666;
+}
+
+.last-incidents{
+    display: flex;
+    gap: 1rem;
+}
+
+.last-incidents img{
+    width: 5rem;
+    height: 5rem;
+}
+
+.form label {
+  font-size: 14px;
+  margin-top: 10px;
+  display: block;
+}
+
+.form input,
+.form select,
+.form textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.btn {
+    width: 100%;
+  background: #333;
+  color: #fff;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  margin-top: 15px;
+  cursor: pointer;
+}
+
+.checkbox-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 1rem;
+    font-size: 13px;
+}
+
+.checkbox-row label{
+    margin: 0;
+}
+
+input[type="checkbox"] {
+    width: auto;
+    margin-right: .6rem; 
+}
+
+.bottom-nav {
+  display: flex;
+  justify-content: space-around;
+  border-top: 1px solid #ccc;
+  padding: 10px 0;
+  background: #fafafa;
+}
+
+.nav-btn {
+  text-decoration: none;
+  color: #666;
+  font-size: 14px;
+}
+
+.nav-btn.active {
+  color: #000;
+  font-weight: bold;
+}

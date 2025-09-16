@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Reportar Incidente</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="phone">
+    <main class="screen">
+      <h1 class="app-title">Reportar Incidente</h1>
+
+      <form class="form">
+        <label for="ubic">Ubicación</label>
+        <input id="ubic" type="text" placeholder="Ubicación Actual">
+
+        <label for="tipo">Tipo de Incidente</label>
+        <select id="tipo">
+          <option>Bache</option>
+          <option>Alumbrado</option>
+          <option>Residuos</option>
+        </select>
+
+        <label for="desc">Descripción</label>
+        <textarea id="desc" placeholder="Descripción..."></textarea>
+
+        <div class="checkbox-row">
+          <input type="checkbox" id="acepto">
+          <label for="acepto">Acepto los <a href="#">términos y condiciones</a></label>
+        </div>
+
+        <button class="btn" type="button">Enviar Foto y Reportar</button>
+      </form>
+    </main>
+
+    <nav class="bottom-nav">
+      <a href="index.html" class="nav-btn">Inicio</a>
+      <a href="reportar.html" class="nav-btn active">Reportar</a>
+      <a href="reportes.html" class="nav-btn">Mis Reportes</a>
+    </nav>
+  </div>
+</body>
+</html>
